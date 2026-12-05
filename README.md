@@ -1,0 +1,2 @@
+# Basepath
+Static homepage and three bundled prototypes. Extract the ZIP and upload the contents of Basepath to the repository root. Azure Static Web Apps: app_location: public, api_location: '', output_location: '', skip_app_build: true. If uploading the outer folder instead, use Basepath/public. Open public/index.html locally for a preview. Separate apps, no shared database or authentication. Do not publicly deploy HPD-derived workflows without authorization; use a private approved environment for review.
